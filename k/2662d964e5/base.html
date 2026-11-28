@@ -110,7 +110,7 @@ input[type=range]{padding:0;border:0;accent-color:var(--blue)}
  <button class="send" id="send">ענו על כל השאלות כדי לשלוח</button>
  <div class="err" id="err">משהו השתבש בשליחה. אפשר לנסות שוב, או <a href="#" id="waf">לשלוח לי בוואטסאפ</a>.</div>
 
- <div class="thanks" id="T"><div data-logo></div><div class="ok">✓</div><h3 id="th">תודה, קיבלתי!</h3><p id="tp">אעבור על התשובות ואחזור אלייך תוך יום עבודה.</p></div>
+ <div class="thanks" id="T"><div data-logo></div><div class="ok">✓</div><h3 id="th">תודה, קיבלתי!</h3><p id="tp">אעבור על התשובות ואחזור אלייך.</p></div>
 </div></div>
 <script>
 // הכתובת שמקבלים מגוגל אחרי פריסת הסקריפט (Deploy → Web app)
@@ -148,7 +148,7 @@ document.getElementById('send').onclick=()=>{if(done.size<Q.length){focusQ(nextO
  const ans=c=>{const on=[...c.querySelectorAll('.chip.on')].map(x=>x.textContent);if(on.length)return on.join(', ');const r=c.querySelector('input[type=range]');if(r)return c.querySelector('#bv')?.textContent||r.value;const t=c.querySelector('input:not([type=range]),textarea');return t?t.value.trim():''};
  const data={name:nm.value.trim(),phone:tel.value.trim(),answers:Q.slice(1).map(c=>[c.querySelector('.qh b').textContent,ans(c)])};
  const btn=document.getElementById('send');btn.textContent='שולחת…';btn.disabled=true;
- const ok=()=>{S.style.scrollBehavior='auto';S.scrollTop=0;S.style.overflow='hidden';S.scrollTop=0;S.style.overflow='hidden';document.getElementById('th').textContent=`תודה ${nm.value.trim().split(' ')[0]||''}, קיבלתי!`;document.getElementById('tp').innerHTML=`אעבור על התשובות ואחזור אלייך תוך יום עבודה, למספר <b dir="ltr">${tel.value.trim()}</b>`;document.getElementById('T').classList.add('on')};
+ const ok=()=>{S.style.scrollBehavior='auto';S.scrollTop=0;S.style.overflow='hidden';S.scrollTop=0;S.style.overflow='hidden';document.getElementById('th').textContent=`תודה ${nm.value.trim().split(' ')[0]||''}, קיבלתי!`;document.getElementById('tp').innerHTML=`אעבור על התשובות ואחזור אלייך, למספר <b dir="ltr">${tel.value.trim()}</b>`;document.getElementById('T').classList.add('on')};
  const fail=()=>{btn.disabled=false;btn.textContent='לא הצלחנו לשלוח · לנסות שוב';document.getElementById('err').classList.add('on')};
  if(window.google&&google.script&&google.script.run){google.script.run.withSuccessHandler(t=>t==='ok'?ok():fail()).withFailureHandler(fail).submit(data);return}
  if(!ENDPOINT){fail();return}
