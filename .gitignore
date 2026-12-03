@@ -70,3 +70,5 @@
 !video-checklist/**
 !broll/
 !broll/**
+!scheduled-tasks/
+!scheduled-tasks/**
