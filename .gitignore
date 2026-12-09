@@ -74,3 +74,5 @@
 !scheduled-tasks/**
 !remote-control/
 !remote-control/**
+!build-instead/
+!build-instead/**
