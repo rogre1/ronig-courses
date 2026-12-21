@@ -581,9 +581,13 @@ footer .logo{display:flex;width:fit-content;--li:#4F7DB0;color:var(--navy);margi
 /* ===== family guide ===== */
 section.step{scroll-margin-top:90px}
 .more{margin-top:26px}
-.more summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:14px 24px;border-radius:99px;background:linear-gradient(200deg,#34557A,#1F3550);border:2px solid #7FE3D8;color:#fff;font-weight:800;font-size:1.2rem;box-shadow:0 10px 24px rgba(31,53,80,.2)}
+.more summary{list-style:none;cursor:pointer;display:block;text-align:center;padding:20px 22px 22px;border-radius:28px;background:linear-gradient(200deg,#34557A,#1F3550);border:2px solid #7FE3D8;color:#fff;box-shadow:0 10px 24px rgba(31,53,80,.2)}
+.more .mh{display:block;font-weight:800;font-size:1.5rem;line-height:1.2}
+.more .mb{display:inline-flex;align-items:center;gap:10px;margin-top:12px;min-height:46px;padding:9px 26px;border-radius:99px;background:#7FE3D8;color:#1F3550;font-weight:800;font-size:1.1rem}
+.more .o2,.more[open] .o1{display:none}
+.more[open] .o2{display:inline}
 .more summary::-webkit-details-marker{display:none}
-.more summary svg{color:#7FE3D8;transition:transform .3s}
+.more summary svg{transition:transform .3s}
 .more[open] summary svg{transform:rotate(180deg)}
 .more summary:focus-visible{outline:3px solid #4F7DB0;outline-offset:3px}
 .more .rgcc{margin-top:14px}
@@ -620,7 +624,7 @@ section.step{scroll-margin-top:90px}
   <p class="lead">בוחרים רעיון, מעתיקים את הפרומפט וממלאים את הפרטים שלכם. קלוד בונה ואתם משחקים, מבשלים ומדפדפים יחד.</p>
 </section>
 
-<details class="more"><summary><span>🔥 רוצים ללמוד עוד?</span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5 12.5l7 7 7-7"/></svg></summary><a class="rgcc" href="https://claude.roni-green.com/?from=guide-family" data-rgcm="guide-family-course-top"><span class="cf"></span><span class="bd">🔥 בונים עם קלוד יחד איתי, צעד אחרי צעד</span><span class="h">מייעלים את העסק <em>עם קלוד</em></span><span class="p">בקורס בונים עם קלוד צעד אחרי צעד, איתי על המסך, את הכלים שאני משתמשת בהם בעסק שלי. מתחילים מהצעד הראשון, גם בלי שום ניסיון.</span><span class="ch"><span>סקילים</span><span>דף נחיתה</span><span>עריכת סרטונים</span><span>תגובות אוטומטיות</span><span>סוכנים</span><span>דשבורד לכל העסק</span><span>ועוד!</span></span><span class="rw"><span class="bt">בואו ללמוד איתי ←</span></span></a></details><a class="rgcm-mini" href="https://roni-green.com/community/" data-rgcm="guide-family-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg> ובינתיים, עוד מדריכים חינם בקהילת הוואטסאפ שלי <span>להצטרפות ←</span></a>
+<details class="more"><summary><span class="mh">🔥 רוצים ללמוד עוד?</span><span class="mb"><span class="o1">לחצו לפתיחה</span><span class="o2">לסגירה</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5 12.5l7 7 7-7"/></svg></span></summary><a class="rgcc" href="https://claude.roni-green.com/?from=guide-family" data-rgcm="guide-family-course-top"><span class="cf"></span><span class="bd">🔥 בונים עם קלוד יחד איתי, צעד אחרי צעד</span><span class="h">מייעלים את העסק <em>עם קלוד</em></span><span class="p">בקורס בונים עם קלוד צעד אחרי צעד, איתי על המסך, את הכלים שאני משתמשת בהם בעסק שלי. מתחילים מהצעד הראשון, גם בלי שום ניסיון.</span><span class="ch"><span>סקילים</span><span>דף נחיתה</span><span>עריכת סרטונים</span><span>תגובות אוטומטיות</span><span>סוכנים</span><span>דשבורד לכל העסק</span><span>ועוד!</span></span><span class="rw"><span class="bt">בואו ללמוד איתי ←</span></span></a></details><a class="rgcm-mini" href="https://roni-green.com/community/" data-rgcm="guide-family-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg> ובינתיים, עוד מדריכים חינם בקהילת הוואטסאפ שלי <span>להצטרפות ←</span></a>
 
 <section class="step"><div class="step-head"><div><h2>לפני שמתחילים</h2></div></div><ol class="steps"><li>יוצרים במחשב <b>תיקייה חדשה</b> ושמים בה את התמונות או ההקלטות, לפי מה שתבחרו לעשות בהמשך.</li><li>פותחים <b>קלוד קוד</b> באפליקציה של קלוד במחשב ובוחרים את התיקייה הזו.</li><li>מעתיקים את הפרומפט ומחליפים את מה שכתוב <b>בסוגריים המרובעים</b> בפרטים שלכם.</li><li>קלוד עובד ולפעמים שואל שאלות. פשוט עונים לו.</li></ol><p class="pick">מה עושים הערב?</p><div class="picks"><a href="#game"><b>1</b>ממציאים משחק</a><a href="#drawings"><b>2</b>ציורים שהופכים לסיפור</a><a href="#trivia"><b>3</b>טריוויה על המשפחה שלכם</a><a href="#escape"><b>4</b>חדר בריחה בסלון</a><a href="#chef"><b>5</b>ערב שף ממה שיש במקרר</a><a href="#book"><b>6</b>הסיפור של סבא וסבתא</a></div></section>
 
@@ -649,9 +653,16 @@ section.step{scroll-margin-top:90px}
 1. תסתכל על כל ציור ותכתוב לנו במשפט מה אתה רואה בו.
 2. תשאל את הילדים 3 שאלות, אחת בכל פעם, למשל איך קוראים לדמות וממה היא מפחדת. תחכה לתשובה לפני השאלה הבאה.
 3. תכתוב סיפור אחד קצר ומצחיק שכל הציורים משתתפים בו, עם התחלה, בעיה וסוף טוב. תשתמש בתשובות של הילדים.
-4. תבנה מזה ספר דיגיטלי שמדפדפים בו בדפדפן, בקובץ אחד: כריכה, ציור אחד בכל עמוד ומשפטים קצרים בגופן גדול.
+4. תבנה מזה ספר דיגיטלי שמדפדפים בו בדפדפן, בקובץ אחד: כריכה ועמודים עם משפטים קצרים בגופן גדול.
 
-חשוב: הציורים נשארים בדיוק כמו שהילדים ציירו. מותר לך רק לחתוך את הרקע מסביב לדף, ליישר ולהבהיר את הצילום. לא לצייר מחדש ולא לשנות אותם.
+איך הספר ייראה: עולם שלם מגזרי נייר.
+- תגזור כל דמות מתוך הציור שלה ותשאיר מסביבה מסגרת לבנה דקה, כמו מדבקה.
+- לכל עמוד תבנה רקע משכבות של נייר צבעוני עם צל עדין ביניהן, לפי מה שקורה בסיפור: גבעות, ים, ירח ענק בלילה.
+- הדמויות גדולות ונמצאות בתוך העולם: עומדות על הגבעה, טסות ליד הירח. הן יכולות להיפגש באותו עמוד.
+- המשפטים כתובים על רצועת נייר בהירה בתחתית ולא מסתירים את הדמויות.
+- כשעוברים עמוד, הדמויות נכנסות בתנועה קטנה.
+
+חשוב: הציורים נשארים בדיוק כמו שהילדים ציירו. מותר לך רק לגזור אותם מהדף, ליישר ולהבהיר את הצילום. לא לצייר מחדש ולא לשנות אותם. תבדוק מקרוב שלא נחתכו זנב, שפם או כתר.
 בכריכה תכתוב את שמות הילדים בתור המאיירים.
 
 בסוף תעבור על כל העמודים, תוודא שהכל נראה טוב במחשב ובטלפון ותפתח לנו את הספר.</div><button class="expand" type="button">להצגת כל הפרומפט</button></section>
@@ -667,10 +678,16 @@ section.step{scroll-margin-top:90px}
 5. תבנה מזה משחק שנפתח בדפדפן, בקובץ אחד: בוחרים כמה שחקנים או קבוצות יש, כל אחד עונה בתורו, יש ניקוד ואחרי כל תשובה מופיע הסיפור האמיתי במשפט או שניים.
 6. מסך סיום עם המנצחים.
 
+איך המשחק ייראה: אלבום תמונות משפחתי.
+- רקע בצבע שמנת וצבעים חמים ורגועים.
+- בצד אחד תמונת פולארויד קצת עקומה, מודבקת בסרט דביק ובתוכה איור קטן של המקום או הרגע שעליו שואלים. מתחת כתוב שם הסיפור בכתב יד.
+- בצד השני השאלה בגדול ו-4 תשובות בכרטיסים מעוגלים, עם אימוג׳י שמתאים לכל תשובה.
+- האיור לא מגלה את התשובה. אחרי שעונים הוא מתחלף באיור של מה שקרה באמת והתשובה הנכונה נצבעת בירוק עדין.
+
 הכל בעברית ובגופן גדול, כדי שאפשר יהיה לשחק מול הטלוויזיה.
 לפני שהילדים רואים, תראה לי את רשימת השאלות והתשובות לאישור. אחרי שאאשר, תבדוק את המשחק מהתחלה ועד הסוף ותפתח אותו.</div><button class="expand" type="button">להצגת כל הפרומפט</button><div class="note why"><span class="ic">🎙️</span><div><b>הקלטה הופכת קודם לטקסט.</b> קלוד קוד לא מתמלל לבד, לכן בפעם הראשונה הוא יבקש להתקין כלי תמלול חינמי. בבדיקה שלי הוא הוריד קובץ של כ-1.5 ג׳יגה, לכן כדאי לעשות את זה לפני הערב. אחר כך הכלי נשאר במחשב.</div></div></section>
 
-<section class="step" id="escape"><div class="step-head"><div class="num">4</div><div><h2>חדר בריחה בסלון</h2></div></div><p>מצלמים סרטון קצר של הבית. קלוד בונה חידות מהחפצים שלכם, קודים ושעון שסופר לאחור.</p><div class="shots n1"><figure><img src="escape-1.jpg" alt="סיפור הפתיחה של המשחק" loading="lazy"><figcaption>סיפור הפתיחה של המשחק</figcaption></figure></div><h3>מה מכינים</h3><ul class="dots"><li>סרטון של חצי דקה עד דקה, לאט ובאור טוב</li><li>מתקרבים לחפצים מעניינים: מדף ספרים, תמונות, שעון</li><li>מחליטים אם כולם משחקים או שאחד מארגן</li></ul><h3>מה כותבים לקלוד</h3><div class="prompt long"><button class="copy" type="button">העתקה</button><span class="lbl">פרומפט להעתקה</span>צילמתי סרטון קצר של הבית: <span class="fill">[כאן גוררים את הסרטון לשיחה]</span>
+<section class="step" id="escape"><div class="step-head"><div class="num">4</div><div><h2>חדר בריחה בסלון</h2></div></div><p>מצלמים סרטון קצר של הבית. קלוד בונה חידות מהחפצים שלכם, קודים ושעון שסופר לאחור.</p><div class="shots n1"><figure><img src="escape-1.jpg" alt="מחפשים את הרמז עם הפנס" loading="lazy"><figcaption>מחפשים את הרמז עם הפנס</figcaption></figure></div><h3>מה מכינים</h3><ul class="dots"><li>סרטון של חצי דקה עד דקה, לאט ובאור טוב</li><li>מתקרבים לחפצים מעניינים: מדף ספרים, תמונות, שעון</li><li>מחליטים אם כולם משחקים או שאחד מארגן</li></ul><h3>מה כותבים לקלוד</h3><div class="prompt long"><button class="copy" type="button">העתקה</button><span class="lbl">פרומפט להעתקה</span>צילמתי סרטון קצר של הבית: <span class="fill">[כאן גוררים את הסרטון לשיחה]</span>
 מי משחק: <span class="fill">[למשל: שני ילדים בני 7 ו-10 ושני הורים]</span>
 כמה זמן יש לנו: <span class="fill">[למשל: 20 דקות]</span>
 
@@ -682,6 +699,13 @@ section.step{scroll-margin-top:90px}
 5. תבנה את המשחק בקובץ אחד שנפתח בדפדפן: סיפור פתיחה, שעון שסופר לאחור, החידות אחת אחרי השנייה, מקום להקליד את הקוד, רמזים למי שנתקע ומסך ניצחון.
 6. אם יש מארגן, תכין לו גם חוברת PDF להדפסה: מה להחביא ואיפה, כל הפתרונות, מה לומר לשחקנים והפתקים לגזירה.
 
+איך המשחק ייראה: הבית שלנו בלילה, עם פנס.
+- ברקע תמונות של הבית מתוך הסרטון, חשוכות כמעט לגמרי.
+- עיגול אור של פנס זז עם העכבר או עם האצבע וחושף את החדר. בטלוויזיה בלי עכבר אפשר להזיז אותו גם עם החצים.
+- בכל חידה מחפשים עם הפנס את החפץ הנכון ולוחצים עליו. רק אז מקלידים את הקוד.
+- החידה כתובה בתיבה כהה בתחתית המסך, באותיות גדולות. היא לא מסתירה את החפץ.
+- למעלה השעון שסופר לאחור וסימון של כמה חידות כבר פתרנו. במסך הניצחון האור נדלק בכל הבית.
+
 כללים:
 - כל חידה חייבת להתבסס על משהו שרואים בבירור בסרטון. אם אתה לא בטוח בכמות או בפרט, תשאל אותי ואל תנחש.
 - בלי חידות שדורשות לטפס, להרים דברים כבדים או להתקרב לאש, לחשמל, לתרופות ולחומרי ניקוי.
@@ -689,7 +713,7 @@ section.step{scroll-margin-top:90px}
 
 בסוף תפתור בעצמך את כל המשחק, תוודא שכל קוד עובד ותפתח לנו אותו.</div><button class="expand" type="button">להצגת כל הפרומפט</button><div class="duo"><div><h4>כולם משחקים</h4><p>הכל קורה על המסך ובחפצים שבבית. אף אחד לא יודע את הפתרונות.</p></div><div><h4>אחד מארגן</h4><p>קלוד מכין לו חוברת להדפסה עם הפתרונות ועם פתקים להחביא.</p></div></div><div class="note why"><span class="ic">🎬</span><div><b>קלוד צריך להוציא תמונות מהסרטון.</b> אם אין במחשב כלי מתאים, הוא יבקש להתקין אחד חינמי. אם זה מסתבך, אפשר לצלם 10 תמונות של הבית במקום סרטון.</div></div></section>
 
-<section class="step" id="chef"><div class="step-head"><div class="num">5</div><div><h2>ערב שף ממה שיש במקרר</h2></div></div><p>מצלמים את המקרר הפתוח. קלוד מציע 3 מנות ומחלק לכל אחד תפקיד.</p><div class="shots n1"><figure><img src="chef-1.jpg" alt="בכל שלב כתוב מי עושה מה" loading="lazy"><figcaption>בכל שלב כתוב מי עושה מה</figcaption></figure></div><h3>מה מכינים</h3><ul class="dots"><li>תמונה אחת ברורה של המקרר ואם צריך עוד אחת של המזווה</li><li>רשימה של אלרגיות ודברים שלא אוהבים</li><li>מי מבשל ובני כמה הילדים</li></ul><h3>מה כותבים לקלוד</h3><div class="prompt long"><button class="copy" type="button">העתקה</button><span class="lbl">פרומפט להעתקה</span>זאת תמונה של מה שיש לנו במקרר: <span class="fill">[כאן גוררים את התמונה לשיחה]</span>
+<section class="step" id="chef"><div class="step-head"><div class="num">5</div><div><h2>ערב שף ממה שיש במקרר</h2></div></div><p>מצלמים את המקרר הפתוח. קלוד מציע 3 מנות ומחלק לכל אחד תפקיד.</p><div class="shots n1"><figure><img src="chef-1.jpg" alt="לכל אחד קלף עם המשימה שלו" loading="lazy"><figcaption>לכל אחד קלף עם המשימה שלו</figcaption></figure></div><h3>מה מכינים</h3><ul class="dots"><li>תמונה אחת ברורה של המקרר ואם צריך עוד אחת של המזווה</li><li>רשימה של אלרגיות ודברים שלא אוהבים</li><li>מי מבשל ובני כמה הילדים</li></ul><h3>מה כותבים לקלוד</h3><div class="prompt long"><button class="copy" type="button">העתקה</button><span class="lbl">פרומפט להעתקה</span>זאת תמונה של מה שיש לנו במקרר: <span class="fill">[כאן גוררים את התמונה לשיחה]</span>
 מה עוד יש בבית: <span class="fill">[למשל: פסטה, אורז, שמן, תבלינים]</span>
 מי מבשל הערב: <span class="fill">[למשל: נועה בת 7, איתי בן 10, אמא ואבא]</span>
 אלרגיות ומה לא אוהבים: <span class="fill">[למשל: אלרגיה לאגוזים, איתי לא אוכל עגבניות]</span>
@@ -700,7 +724,13 @@ section.step{scroll-margin-top:90px}
 2. תציע 3 מנות שאפשר להכין רק ממה שיש לנו. לכל מנה תכתוב כמה זמן היא לוקחת ואנחנו נבחר אחת.
 3. אחרי שנבחר, תבנה לנו עמוד אחד שנפתח בדפדפן: שם מצחיק למנה, המצרכים והשלבים לפי הסדר.
 4. לכל שלב תכתוב מי עושה אותו, כך שלכל אחד יש תפקיד שמתאים לגיל שלו ואף אחד לא מחכה הרבה זמן. סכין חדה, תנור וכיריים הם רק למבוגרים.
-5. תוסיף סימון לכל שלב שסיימנו, טיימר בשלבים שצריך לחכות בהם וטקס טעימות קצר לסוף: כל אחד נותן ציון ואומר משפט של שופט.
+5. תוסיף טיימר בשלבים שצריך לחכות בהם וטקס טעימות קצר לסוף: כל אחד נותן ציון ואומר משפט של שופט.
+
+איך העמוד ייראה: לכל אחד יש קלף.
+- בכל שלב רואים קלפים גדולים וצבעוניים, אחד לכל מי שמבשל: צבע קבוע משלו, אימוג׳י גדול של המשימה שלו עכשיו (למשל גבינה למי שמגרד גבינה, לא פרצוף), השם שלו ומשפט קצר אחד על מה שהוא עושה.
+- לוחצים על הקלף כשמסיימים והוא מסומן ב-✓. כשכל הקלפים מסומנים עוברים לשלב הבא.
+- למי שאין משימה באותו שלב נותנים תפקיד קטן ומצחיק, למשל שומר הטעימות.
+- רקע בהיר וחמים ופס התקדמות שמראה כמה שלבים נשארו עד שאוכלים.
 
 העמוד צריך להיות נוח לקריאה ממרחק, גם מהמחשב שעומד במטבח וגם מטלפון: גופן גדול ושלב אחד ברור בכל פעם.
 תבדוק מול רשימת האלרגיות לפני שאתה מראה לנו ותזכיר לנו לבדוק את האריזות.</div><button class="expand" type="button">להצגת כל הפרומפט</button><div class="note warn"><span class="ic">✋</span><div><b>קלוד רואה רק מה שבתמונה.</b> לפני שמבשלים עוברים על רשימת המצרכים ובודקים אלרגיות ותאריכים על האריזות עצמן.</div></div></section>
