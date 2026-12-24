@@ -86,3 +86,5 @@
 !muse/**
 !family/
 !family/**
+!detox/
+!detox/**
