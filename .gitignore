@@ -88,3 +88,5 @@
 !family/**
 !detox/
 !detox/**
+!muse-prompts/
+!muse-prompts/**
